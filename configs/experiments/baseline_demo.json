@@ -1,0 +1,9 @@
+{
+  "experiment": "baseline_demo",
+  "dataset": "demo_sentiment",
+  "model": "mock",
+  "method": "softmax",
+  "ood_dataset": "demo_news",
+  "calibration": true,
+  "seed": 42
+}

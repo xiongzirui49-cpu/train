@@ -1,0 +1,8 @@
+{
+  "name": "qwen",
+  "adapter": "qwen",
+  "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_path": null,
+  "max_seq_length": 512,
+  "load_in_4bit": false
+}

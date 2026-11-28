@@ -1,0 +1,17 @@
+{
+  "name": "agnews",
+  "source": "hf",
+  "hf_path": "ag_news",
+  "task": "classification",
+  "num_classes": 4,
+  "labels": ["World", "Sports", "Business", "Sci/Tech"],
+  "label_words": [["world"], ["sports"], ["business"], ["technology"]],
+  "text_field": "text",
+  "label_field": "label",
+  "distribution": "ID",
+  "split_spec": {
+    "train": {"hf_split": "train", "start": 0, "end": 100000},
+    "cal":   {"hf_split": "train", "start": 100000, "end": 102000},
+    "test":  {"hf_split": "test"}
+  }
+}

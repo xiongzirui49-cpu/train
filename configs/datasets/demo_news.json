@@ -1,0 +1,8 @@
+{
+  "name": "demo_news",
+  "source": "builtin",
+  "task": "classification",
+  "num_classes": 2,
+  "labels": ["negative", "positive"],
+  "distribution": "OOD"
+}

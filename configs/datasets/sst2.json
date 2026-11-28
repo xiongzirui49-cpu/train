@@ -1,0 +1,18 @@
+{
+  "name": "sst2",
+  "source": "hf",
+  "hf_path": "glue",
+  "hf_name": "sst2",
+  "task": "classification",
+  "num_classes": 2,
+  "labels": ["negative", "positive"],
+  "label_words": [["negative", "bad"], ["positive", "good"]],
+  "text_field": "sentence",
+  "label_field": "label",
+  "distribution": "ID",
+  "split_spec": {
+    "train": {"hf_split": "train", "start": 0, "end": 60000},
+    "cal":   {"hf_split": "train", "start": 60000, "end": 61000},
+    "test":  {"hf_split": "validation"}
+  }
+}

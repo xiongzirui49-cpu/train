@@ -1,0 +1,9 @@
+{
+  "name": "demo_sentiment",
+  "source": "builtin",
+  "task": "classification",
+  "num_classes": 2,
+  "labels": ["negative", "positive"],
+  "label_words": [["negative"], ["positive"]],
+  "distribution": "ID"
+}

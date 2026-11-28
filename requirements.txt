@@ -1,0 +1,19 @@
+# 核心依赖（metrics / Dirichlet 数学 / 可视化只需前三个）
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# 模型层（Qwen 适配器 / 证据头训练）。torch 请先按官网指引装对应 CUDA 版本：
+# https://pytorch.org/get-started/locally/
+torch>=2.1
+transformers>=4.40
+accelerate>=0.30
+
+# 可选：4bit 量化加载大模型（Windows 需对应平台 wheel）
+# bitsandbytes>=0.43
+
+# 可选：从 HuggingFace 拉取 SST-2 / AG News（也可用本地 jsonl，见 data/README.md）
+# datasets>=2.18
+
+# 可选：Web 看板（app/dashboard.py）
+# streamlit>=1.30

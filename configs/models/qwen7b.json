@@ -1,0 +1,8 @@
+{
+  "name": "qwen7b",
+  "adapter": "qwen",
+  "hf_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": null,
+  "max_seq_length": 512,
+  "load_in_4bit": true
+}

@@ -1,0 +1,9 @@
+{
+  "experiment": "dirichlet_demo",
+  "dataset": "demo_sentiment",
+  "model": "mock",
+  "method": "dirichlet",
+  "ood_dataset": "demo_news",
+  "seed": 42,
+  "evidence": {"hidden_dim": 128, "epochs": 60, "lr": 0.001, "kl_anneal_steps": 10}
+}

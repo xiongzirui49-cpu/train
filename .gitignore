@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 实验产物（默认不入库；基线结果可显式 git add -f）
+outputs/*
+!outputs/.gitkeep
+
+# 数据（只开源接口与配置，不开放数据本体）
+data/raw/*
+data/processed/*
+data/splits/*
+!data/**/.gitkeep
+
+# 模型权重与缓存
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
+llm_cache/
+
+# 本地私有配置（真实路径/密钥放这里，不入库）
+configs/**/local*.json
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+{
+  "name": "mock",
+  "adapter": "mock",
+  "noise_scale": 1.0,
+  "signal_scale": 1.6
+}

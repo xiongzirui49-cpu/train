@@ -1,0 +1,9 @@
+{
+  "name": "mytask",
+  "source": "local",
+  "task": "classification",
+  "num_classes": 2,
+  "labels": ["negative", "positive"],
+  "label_words": [["negative"], ["positive"]],
+  "distribution": "ID"
+}

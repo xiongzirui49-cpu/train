@@ -9,6 +9,9 @@ NLL 评估、日志与可复现落盘被保留并通用化；研究对象换成�
 > 定位红线：小说质量分 / 51 维风格特征 / 盲评结果**不是**预测正确性标签。
 > UQ 实验必须有可验证的任务标签（分类 gold label）。详见 [docs/ROADMAP.md](docs/ROADMAP.md)。
 
+**新手必读**：[docs/GUIDE.md](docs/GUIDE.md)（是什么/导入数据/训练/云端协同）·
+[CONTRIBUTING.md](CONTRIBUTING.md)（GitHub 多人协作规范）。
+
 ## 六层架构
 
 ```
